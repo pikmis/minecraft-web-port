@@ -1,0 +1,10 @@
+*.bak
+__pycache__/
+*.pyc
+*.class
+*.zip
+*.jar
+.env*
+*.log
+/icons.png
+/icons.json
